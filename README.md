@@ -1,6 +1,6 @@
 # AI Status App
 
-A small Python web service built with FastAPI. I'm using it to learn DevOps practices step by step, starting with version control, automated testing and a clean project setup.
+A small Python web service built with FastAPI. The goal is a tool that explains error messages in plain English. I'm building it in stages to learn how software is tested, packaged, released and monitored.
 
 ## Endpoints
 
