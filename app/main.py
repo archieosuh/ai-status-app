@@ -15,5 +15,5 @@ def version() -> dict[str, str]:
 
 @app.get("/")
 def home() -> dict[str, str]:
-    return {"message": "Hello from my DevOps project"}
+    return {"message": "This is a bad change"}
 
