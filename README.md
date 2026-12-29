@@ -63,7 +63,7 @@ The `/version` endpoint was written with an AI assistant, following the rules in
 ## Progress
 
 - [x] Python web service with automated tests
-- [ ] Docker container
-- [ ] CI/CD pipeline with GitHub Actions
+- [x] Docker container
+- [x] CI/CD pipeline with GitHub Actions
 
 This project follows the [Pleiniq DevOps and Cloud roadmap](https://pleiniq.com/roadmaps/devops-cloud).
